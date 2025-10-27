@@ -46,8 +46,8 @@ div {
     font-size: 8em;
 }
 
-#guesses {
-    font-size: 9em;
+.guessesContainer {
+    font-size: 3em;
     position: absolute;
     top: 20%;
     left: 0;
@@ -100,7 +100,11 @@ div {
         font-size: 6em;
     }
 
-    #guesses {
+    #guessesContainer {
         font-size: 7em;
     }
+
+    #newPuzzle {
+    font-size: 3em;
+}
 }
